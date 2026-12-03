@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="560" fill="#ffffff"/>
+  <text x="40" y="52" font-size="28" font-weight="700" fill="#0f172a">Shorts Autopilot: user flow</text>
+  <text x="40" y="82" font-size="16" fill="#475569">The only user is the channel owner.</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+
+  <text x="40" y="128" font-size="15" font-weight="700" fill="#0d9488">ONE-TIME SETUP</text>
+  <g font-size="14" fill="#334155">
+    <rect x="40" y="145" width="250" height="110" rx="10" fill="#ecfeff" stroke="#0d9488"/>
+    <text x="58" y="177" font-size="16" font-weight="700" fill="#0f172a">1. Owner runs setup</text>
+    <text x="58" y="202">Local helper script opens</text>
+    <text x="58" y="222">Google sign-in in the browser</text>
+
+    <rect x="330" y="145" width="250" height="110" rx="10" fill="#ecfeff" stroke="#0d9488"/>
+    <text x="348" y="177" font-size="16" font-weight="700" fill="#0f172a">2. Google consent</text>
+    <text x="348" y="202">Owner picks their channel and</text>
+    <text x="348" y="222">grants upload + read-only</text>
+
+    <rect x="620" y="145" width="250" height="110" rx="10" fill="#ecfeff" stroke="#0d9488"/>
+    <text x="638" y="177" font-size="16" font-weight="700" fill="#0f172a">3. Channel confirmed</text>
+    <text x="638" y="202">channels.list shows the channel</text>
+    <text x="638" y="222">name before anything is saved</text>
+
+    <rect x="910" y="145" width="250" height="110" rx="10" fill="#ecfeff" stroke="#0d9488"/>
+    <text x="928" y="177" font-size="16" font-weight="700" fill="#0f172a">4. Token stored</text>
+    <text x="928" y="202">Refresh token saved as an</text>
+    <text x="928" y="222">encrypted secret</text>
+  </g>
+  <line x1="290" y1="200" x2="326" y2="200" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="580" y1="200" x2="616" y2="200" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="870" y1="200" x2="906" y2="200" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+
+  <text x="40" y="318" font-size="15" font-weight="700" fill="#0d9488">EVERY DAY (AUTOMATIC)</text>
+  <g font-size="14" fill="#334155">
+    <rect x="40" y="335" width="250" height="110" rx="10" fill="#ffffff" stroke="#64748b"/>
+    <text x="58" y="367" font-size="16" font-weight="700" fill="#0f172a">5. Video made</text>
+    <text x="58" y="392">Scheduled job writes, voices</text>
+    <text x="58" y="412">and renders one Short</text>
+
+    <rect x="330" y="335" width="250" height="110" rx="10" fill="#fef2f2" stroke="#dc2626"/>
+    <text x="348" y="367" font-size="16" font-weight="700" fill="#0f172a">6. Uploaded private</text>
+    <text x="348" y="392">videos.insert with publishAt</text>
+    <text x="348" y="412">and synthetic-media flag</text>
+
+    <rect x="620" y="335" width="250" height="110" rx="10" fill="#ffffff" stroke="#64748b"/>
+    <text x="638" y="367" font-size="16" font-weight="700" fill="#0f172a">7. Owner reviews</text>
+    <text x="638" y="392">18+ hours in YouTube Studio;</text>
+    <text x="638" y="412">deletes anything not approved</text>
+
+    <rect x="910" y="335" width="250" height="110" rx="10" fill="#ffffff" stroke="#64748b"/>
+    <text x="928" y="367" font-size="16" font-weight="700" fill="#0f172a">8. Goes public</text>
+    <text x="928" y="392">YouTube publishes it at the</text>
+    <text x="928" y="412">scheduled time</text>
+  </g>
+  <line x1="290" y1="390" x2="326" y2="390" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="580" y1="390" x2="616" y2="390" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="870" y1="390" x2="906" y2="390" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="40" y="480" width="1120" height="52" rx="10" fill="#f1f5f9"/>
+  <text x="60" y="512" font-size="15" fill="#334155">Revoke anytime: Google Account → Security → Third-party apps &amp; services. Uploads stop immediately.</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" font-family="-apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="640" fill="#ffffff"/>
+  <text x="40" y="52" font-size="28" font-weight="700" fill="#0f172a">Shorts Autopilot: architecture</text>
+  <text x="40" y="82" font-size="16" fill="#475569">A scheduled job on the owner's Azure account. One channel, one owner, no end users.</text>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+
+  <!-- Azure boundary -->
+  <rect x="40" y="110" width="760" height="380" rx="14" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="6 5"/>
+  <text x="60" y="140" font-size="15" font-weight="600" fill="#334155">Owner's Azure subscription</text>
+
+  <rect x="70" y="170" width="300" height="130" rx="10" fill="#ecfeff" stroke="#0d9488" stroke-width="2"/>
+  <text x="90" y="202" font-size="18" font-weight="700" fill="#0f172a">Scheduled job</text>
+  <text x="90" y="228" font-size="14" fill="#334155">Azure Container Apps, runs twice a day</text>
+  <text x="90" y="250" font-size="14" fill="#334155">Script → voice → visuals → captions</text>
+  <text x="90" y="272" font-size="14" fill="#334155">→ rendered vertical video (ffmpeg)</text>
+
+  <rect x="70" y="340" width="300" height="120" rx="10" fill="#ffffff" stroke="#64748b"/>
+  <text x="90" y="372" font-size="18" font-weight="700" fill="#0f172a">Secrets</text>
+  <text x="90" y="398" font-size="14" fill="#334155">OAuth refresh token (owner's channel)</text>
+  <text x="90" y="420" font-size="14" fill="#334155">AI service keys. Encrypted at rest.</text>
+
+  <rect x="460" y="340" width="300" height="120" rx="10" fill="#ffffff" stroke="#64748b"/>
+  <text x="480" y="372" font-size="18" font-weight="700" fill="#0f172a">File storage</text>
+  <text x="480" y="398" font-size="14" fill="#334155">Finished videos, titles, descriptions,</text>
+  <text x="480" y="420" font-size="14" fill="#334155">review checklists, upload log</text>
+  <text x="480" y="442" font-size="14" fill="#334155">No YouTube user data stored</text>
+
+  <line x1="220" y1="300" x2="220" y2="336" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="370" y1="290" x2="456" y2="370" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- External services -->
+  <rect x="860" y="130" width="300" height="110" rx="10" fill="#ffffff" stroke="#64748b"/>
+  <text x="880" y="162" font-size="18" font-weight="700" fill="#0f172a">AI services</text>
+  <text x="880" y="188" font-size="14" fill="#334155">Claude (script), Gemini (voice,</text>
+  <text x="880" y="210" font-size="14" fill="#334155">images). Owner's own accounts.</text>
+
+  <rect x="860" y="300" width="300" height="160" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="880" y="332" font-size="18" font-weight="700" fill="#0f172a">YouTube Data API v3</text>
+  <text x="880" y="358" font-size="14" fill="#334155">videos.insert: upload as private</text>
+  <text x="880" y="380" font-size="14" fill="#334155">with publishAt + synthetic-media flag</text>
+  <text x="880" y="402" font-size="14" fill="#334155">channels.list (mine=true):</text>
+  <text x="880" y="424" font-size="14" fill="#334155">confirm connected channel</text>
+
+  <line x1="370" y1="200" x2="856" y2="185" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="370" y1="250" x2="856" y2="350" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+  <text x="520" y="250" font-size="13" fill="#475569">OAuth 2.0 (youtube.upload, youtube.readonly)</text>
+
+  <rect x="860" y="500" width="300" height="100" rx="10" fill="#ffffff" stroke="#64748b"/>
+  <text x="880" y="532" font-size="18" font-weight="700" fill="#0f172a">Packet and Particle</text>
+  <text x="880" y="558" font-size="14" fill="#334155">Owner's channel (@packetandparticle)</text>
+  <text x="880" y="580" font-size="14" fill="#334155">Video goes public at publishAt</text>
+  <line x1="1010" y1="460" x2="1010" y2="496" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="40" y="520" width="760" height="80" rx="10" fill="#f1f5f9"/>
+  <text x="60" y="552" font-size="15" fill="#334155">Owner reviews each video in YouTube Studio during the 18+ hour private window</text>
+  <text x="60" y="576" font-size="15" fill="#334155">and can delete it before it goes public. Access can be revoked in Google Account settings.</text>
+</svg>
